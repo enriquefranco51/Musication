@@ -1,0 +1,7 @@
+{
+  "name": "Make Your Own Music!",
+  "description": "An interactive lesson plan to learn the fundamental concepts of music creation and compose your own pieces with the help of AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
